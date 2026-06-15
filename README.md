@@ -1,6 +1,6 @@
 # Course Introduction Repository
 
-This repository contains simple introductory Hello World scripts for practicing basic Python and JavaScript setup.
+This repository contains simple introductory Hello World scripts for CO.EN.AIE.LLL.2026.01.
 
 ## Script Files
 - hello.py
